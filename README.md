@@ -33,10 +33,10 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 ## Je website
 
 <details open>
-  <summary>uitwerken voor kick-off werkgroep</summary>
+  <summary>Ben en jerry website </summary>
 
   ### Je opdracht:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+  https://www.benjerry.nl
 
   #### Screenshot(s) van de eerste pagina (small screen): 
   hier de naam van de pagina  
@@ -57,6 +57,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   ### Bevindingen
   Lijst met je bevindingen die in de test naar voren kwamen:
+  1. Secundaire button verschilt niet veel van de primaire button
+  2. Veel errors bij target
+  3. De keyboard focus volgorde klopt niet helemaal met de lay-out, hij begint namelijk bij de footer
+  4. Slechte of geen alt tekst bij afbeeldingen met tekst erin, vooral bij smaken
+
 
 </details>
 
@@ -88,7 +93,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor 1<sup>e</sup> voortgang</summary>
 
   ### Stand van zaken
-  hier dit ging goed & dit was lastig (neem ook screenshots op van delen van je website en code)
+  Ik merk dat ik veel heb verdrongen qua css en daar me even in moet verdiepen, ik loop daar dus ook een beetje achter 
 
 
   ### Agenda voor meeting
